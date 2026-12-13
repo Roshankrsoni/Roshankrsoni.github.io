@@ -43,7 +43,7 @@ const projects = [
     appStoreLink: "https://apps.apple.com/in/app/asort/id1474066670?l=hi",
     tags: ["React.js", "Node.js", "MongoDB", "REST APIs", "Full Stack"]
   },
-  {
+/*   {
     id: 3,
     title: "Personal Portfolio",
     description: "A modern, performance‑focused portfolio built with React 19, Tailwind CSS v4, and the Motion API. Designed with accessibility, smooth scroll‑based animations, and subtle micro‑interactions to feel fast and polished on every device.",
@@ -52,7 +52,7 @@ const projects = [
     link: "https://roshankrsoni.github.io",
     githubLink: "https://github.com/Roshankrsoni/Roshankrsoni.github.io",
     tags: ["React.js", "TailwindCSS", "Motion", "Vercel"] // Vercel icon works as a general hosting icon
-  },
+  }, */
   {
     id: 4,
     title: "OpenMICR – React Native Cheque Scanner",
