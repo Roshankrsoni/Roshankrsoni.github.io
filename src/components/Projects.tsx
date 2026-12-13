@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { ArrowRight, ExternalLink, Github } from 'lucide-react';
+import { ArrowRight, ExternalLink, Github, Package } from 'lucide-react';
 import { getSkillIcon } from '../utils/icons';
 import { BiLogoPlayStore } from 'react-icons/bi';
 import { FaAppStore } from 'react-icons/fa';
@@ -15,6 +15,8 @@ import imperialDadeImg from '../../assets/imperial-dade.webp';
 import asortSm from '../../assets/asort-480.webp';
 import asortMd from '../../assets/asort-768.webp';
 import asortImg from '../../assets/asort.webp';
+
+import openMicrImg from '../../assets/openmicr-social.png';
 
 const CARD_SIZES = '(min-width: 1024px) 330px, (min-width: 768px) 480px, calc(100vw - 2rem)';
 
@@ -50,6 +52,17 @@ const projects = [
     link: "https://roshankrsoni.github.io",
     githubLink: "https://github.com/Roshankrsoni/Roshankrsoni.github.io",
     tags: ["React.js", "TailwindCSS", "Motion", "Vercel"] // Vercel icon works as a general hosting icon
+  },
+  {
+    id: 4,
+    title: "OpenMICR – React Native Cheque Scanner",
+    description: "An open-source npm library that reads cheque MICR lines entirely offline on Android and iOS. A native C++ engine extracts structured JSON from cheque photos, with automatic detection of common US, Canadian and Indian formats.",
+    image: openMicrImg,
+    srcset: `${openMicrImg} 1200w`,
+    link: "https://openmicr.vercel.app/",
+    githubLink: "https://github.com/Roshankrsoni/react-native-check-scan-micr",
+    npmLink: "https://www.npmjs.com/package/react-native-check-scan-micr",
+    tags: ["React Native", "C++", "iOS", "Android", "Open Source"]
   }
 ];
 const getSkillColor = (skill: string) => {
@@ -135,6 +148,11 @@ export default function Projects() {
                   {project.githubLink && (
                     <a target="_blank" aria-label={`View ${project.title} on GitHub`} href={project.githubLink} className="p-1.5 bg-white dark:bg-slate-800 rounded-full shadow-sm text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors shrink-0">
                       <Github className="w-3.5 h-3.5" />
+                    </a>
+                  )}
+                  {project.npmLink && (
+                    <a target="_blank" rel="noopener noreferrer" aria-label={`View ${project.title} on npm`} href={project.npmLink} className="p-1.5 bg-white dark:bg-slate-800 rounded-full shadow-sm text-red-500 hover:text-red-600 dark:hover:text-red-400 transition-colors shrink-0">
+                      <Package className="w-3.5 h-3.5" />
                     </a>
                   )}
                   <a target="_blank" aria-label={`View ${project.title}`} href={project.link} className="p-1.5 bg-white dark:bg-slate-800 rounded-full shadow-sm text-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition-colors shrink-0">
