@@ -23,13 +23,13 @@ const CARD_SIZES = '(min-width: 1024px) 330px, (min-width: 768px) 480px, calc(10
 const projects = [
   {
     id: 1,
-    title: "Imperial Dade Web & Mobile App",
+    title: "Imperial Brady Web & Mobile App",
     description: "A production‑grade B2B E‑Commerce application for iOS, Android, and web, serving cleaning and foodservice organizations across North America. Built with React Native and Redux Thunk, it supports offline usage, robust search, and frictionless ordering for high‑volume customers.",
     image: imperialDadeImg,
     srcset: `${imperialSm} 480w, ${imperialMd} 768w, ${imperialDadeImg} 1000w`,
     playStoreLink: "https://play.google.com/store/apps/details?id=com.imperialdade.androidapp&hl=en_US",
-    appStoreLink: "https://apps.apple.com/us/app/imperial-dade/id6475366936",
-    link: "https://imperialdade.com",
+    appStoreLink: "https://apps.apple.com/us/app/imperial-brady/id6475366936",
+    link: "https://www.imperialbrady.com/",
     tags: ["React Native", "Redux Thunk", "iOS", "Android", "E-Commerce"]
   },
   {
